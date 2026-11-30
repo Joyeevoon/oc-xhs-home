@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>我的OC小红书主页</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="phone">
+  <div id="pages">
+    <div id="fx-back"></div>
+
+    <!-- ================= 首页 ================= -->
+    <section class="page" id="page-home">
+      <header class="home-top">
+        <button class="ico-btn" data-act="toast" data-msg="私信功能请去「消息」页～"><svg viewBox="0 0 24 24"><path d="M12 3.5c-4.97 0-9 3.6-9 8.04 0 2.2 1 4.2 2.6 5.65L5 20.5l3.55-1.6c1.08.37 2.24.58 3.45.58 4.97 0 9-3.6 9-8.04S16.97 3.5 12 3.5z"/></svg></button>
+        <div class="home-tabs"><span>关注</span><span class="on">发现</span><span id="home-city">上海</span></div>
+        <button class="ico-btn" data-act="toast" data-msg="搜索：试试「OC」「约稿」「吧唧」"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
+      </header>
+      <div class="scroll" id="home-scroll">
+        <div class="waterfall" id="home-feed"></div>
+      </div>
+    </section>
+
+    <!-- ================= 市集 ================= -->
+    <section class="page" id="page-market">
+      <div class="mk-search">
+        <div class="mk-input"><span id="mk-hint">OC亚克力立牌 定制</span><svg viewBox="0 0 24 24"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
+        <span class="mk-go">搜索</span>
+      </div>
+      <div class="mk-cats" id="mk-cats"></div>
+      <div class="mk-coupon"><span class="tag">🏷</span><b>10元</b> 无门槛周边券<span class="mk-get" data-act="toast" data-msg="领取成功！下单自动抵扣10元">限时领取</span></div>
+      <div class="scroll" id="mk-scroll">
+        <div class="waterfall" id="mk-list"></div>
+      </div>
+    </section>
+
+    <!-- ================= 消息 ================= -->
+    <section class="page" id="page-msg">
+      <header class="msg-top"><span></span><b>消息</b><button class="ico-btn" data-act="toast" data-msg="发起群聊"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="3.5"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M17 8v6M14 11h6"/></svg></button></header>
+      <div class="scroll">
+        <div class="msg-icons">
+          <div><i style="background:#ff4d6a">♥</i><span>赞和收藏</span></div>
+          <div><i style="background:#4d8cff">👤</i><span>新增关注</span></div>
+          <div><i style="background:#2fcf8a">💬</i><span>评论和@</span></div>
+        </div>
+        <div id="msg-list"></div>
+      </div>
+    </section>
+
+    <!-- ================= 我 ================= -->
+    <section class="page" id="page-me">
+      <div class="scroll" id="me-scroll">
+        <div class="me-hero">
+          <div class="me-bg" id="me-bg"></div>
+          <div class="me-top">
+            <button class="ico-btn light" data-act="toast" data-msg="菜单"><svg viewBox="0 0 24 24"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg></button>
+            <div class="me-top-r">
+              <button class="pill-btn" id="btn-oc">✦ OC立绘</button>
+              <button class="pill-btn" id="btn-edit"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg>编辑主页</button>
+              <button class="ico-btn light" data-act="toast" data-msg="扫一扫"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5M4 12h16"/></svg></button>
+              <button class="ico-btn light" data-act="toast" data-msg="分享主页链接已复制"><svg viewBox="0 0 24 24"><path d="M14 5l6 6-6 6M20 11H10c-3.3 0-6 2.7-6 6v1"/></svg></button>
+            </div>
+          </div>
+          <div class="me-id">
+            <div class="me-avatar" id="me-avatar"><span class="plus">+</span></div>
+            <div class="me-names">
+              <div class="me-name" id="me-name"></div>
+              <div class="me-sub">小红书号：<span id="me-xhs"></span> <svg viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M5 15V5h10"/></svg></div>
+              <div class="me-sub">IP：<span id="me-ip"></span></div>
+            </div>
+          </div>
+          <div class="me-stats" id="me-stats"></div>
+          <div class="me-bio" id="me-bio"></div>
+          <div class="me-tags" id="me-tags"></div>
+          <div class="me-cards" id="me-cards">
+            <div class="me-card" data-act="toast" data-msg="合作广场"><b>✲ 博主合作</b><span>进入合作广场</span></div>
+            <div class="me-card" data-act="toast" data-msg="群聊"><b>⚇ 群聊</b><span>查看详情</span></div>
+            <div class="me-card" data-act="toast" data-msg="浏览记录"><b>◷ 浏览记录</b><span>看过的笔记</span></div>
+          </div>
+          <div class="me-fx" id="me-fx">
+            <span class="fx-label">特效</span>
+            <button data-fx="rain">🌧 下雨</button>
+            <button data-fx="meteor">🌠 流星雨</button>
+            <button data-fx="star">✨ 星星名字</button>
+          </div>
+        </div>
+        <div class="me-sheet">
+          <div class="me-tabs">
+            <span class="on">笔记</span><span>作品</span><span>🔒评论</span><span>🔒收藏</span><span>🔒赞过</span>
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+          </div>
+          <div class="waterfall" id="me-notes"></div>
+        </div>
+      </div>
+      <div id="oc-layer"><canvas id="oc-canvas"></canvas><div class="oc-empty" id="oc-empty">＋<br>上传你的OC立绘<small>透明底PNG效果最好</small></div></div>
+      <div id="oc-place-bar">
+        <div class="row"><span>大小</span><input type="range" id="oc-size" min="25" max="140" step="1"><button id="oc-flip">↔ 翻转</button></div>
+        <div class="row"><span class="hint">拖动立绘摆位置 · 双指/滚轮缩放</span><button class="red" id="oc-place-done">完成</button></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- 底部导航 -->
+  <nav id="tabbar">
+    <button data-tab="home" class="on">首页</button>
+    <button data-tab="market">市集</button>
+    <button class="tab-plus" id="tab-plus"><span>+</span></button>
+    <button data-tab="msg">消息<i class="badge" id="msg-badge">44</i></button>
+    <button data-tab="me">我</button>
+  </nav>
+
+  <!-- 浮层容器 -->
+  <div id="layers"></div>
+  <div id="fx-layer"></div>
+  <div id="toast"></div>
+  <input type="file" id="file-pick" accept="image/*" hidden>
+</div>
+
+<script src="js/p5.min.js"></script>
+<script src="js/store.js"></script>
+<script src="js/oc-anim.js"></script>
+<script src="js/oc-tools.js"></script>
+<script src="js/goods.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/studio.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
